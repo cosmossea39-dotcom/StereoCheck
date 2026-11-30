@@ -65,7 +65,7 @@ export default function App() {
       <section className="editor-container">
 
         <Editor
-          staticResourcesUrl="/"
+          staticResourcesUrl={import.meta.env.BASE_URL}
           structServiceProvider={structServiceProvider}
           disableMacromoleculesEditor
           onInit={(instance) => {
