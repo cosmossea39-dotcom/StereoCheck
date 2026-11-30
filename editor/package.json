@@ -1,0 +1,21 @@
+{
+  "name": "stereocheck-editor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "ketcher-core": "3.21.0",
+    "ketcher-react": "3.21.0",
+    "ketcher-standalone": "3.21.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.4.1",
+    "vite": "6.3.5"
+  }
+}
