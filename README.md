@@ -18,6 +18,20 @@ StereoCheck is an educational Python application for exploring molecular chirali
 | Bond-order rendering | Distinguishes single, double, and triple bonds |
 | Error handling | Handles invalid SMILES and molecules without chiral centers |
 
+## Screenshots
+
+### Application overview
+
+![StereoCheck overview](screenshots/01-stereocheck-overview.png)
+
+### Interactive 3D molecular structure
+
+![3D structure](screenshots/02-3D-structure.png)
+
+### Analysis results
+
+![Analysis results](screenshots/03-Analysis%20Results.png)
+
 ## How It Works
 
 ```mermaid
