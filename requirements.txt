@@ -1,5 +1,8 @@
+
 rdkit
 numpy
 Pillow
 plotly
 gradio
+fastapi
+uvicorn

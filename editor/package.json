@@ -8,6 +8,7 @@
     "build": "vite build"
   },
   "dependencies": {
+    "events": "^3.3.0",
     "ketcher-core": "3.21.0",
     "ketcher-react": "3.21.0",
     "ketcher-standalone": "3.21.0",
@@ -17,5 +18,8 @@
   "devDependencies": {
     "@vitejs/plugin-react": "4.4.1",
     "vite": "6.3.5"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
   }
 }
